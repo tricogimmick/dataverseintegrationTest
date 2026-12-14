@@ -1,0 +1,159 @@
+systemform:
+  formid: '{64d2c1ad-4c24-4002-901e-cc1583ed6e1d}'
+  IntroducedVersion: 1.0
+  FormPresentation: 1
+  FormActivationState: 1
+  form:
+    tabs:
+      tab:
+        '@name': general
+        '@verticallayout': true
+        '@id': '{d7936944-8ea2-4b05-a6a1-67544f7c2e64}'
+        '@IsUserDefined': 0
+        labels:
+          label:
+            '@description': ''
+            '@languagecode': 1041
+        columns:
+          column:
+          - '@width': 25%
+            sections:
+              section:
+                '@name': ColorStrip
+                '@showlabel': false
+                '@showbar': false
+                '@columns': 1
+                '@IsUserDefined': 0
+                '@id': '{d22817d5-ff6e-4f93-9c84-b4579c34f5b1}'
+                labels:
+                  label:
+                    '@description': ColorStrip
+                    '@languagecode': 1041
+          - '@width': 75%
+            sections:
+              section:
+              - '@name': CardHeader
+                '@showlabel': false
+                '@showbar': false
+                '@columns': 111
+                '@id': '{eb408593-c3ec-4b4c-bdd0-642f5d569dac}'
+                '@IsUserDefined': 0
+                labels:
+                  label:
+                    '@description': ヘッダー
+                    '@languagecode': 1041
+                rows:
+                  row:
+                    cell:
+                    - '@id': '{c89f523b-636a-42de-adb8-9be7b88de9d0}'
+                      '@showlabel': true
+                      '@locklevel': 0
+                      labels:
+                        label:
+                          '@description': ステータス
+                          '@languagecode': 1041
+                      control:
+                        '@id': statuscode
+                        '@classid': '{5D68B988-0661-4db2-BC3E-17598AD3BE6C}'
+                        '@datafieldname': statuscode
+                        '@disabled': false
+                    - '@id': '{b2821cfb-3019-4d18-9bc7-94e3143eeee1}'
+                      '@showlabel': true
+                      '@locklevel': 0
+                      labels:
+                        label:
+                          '@description': ''
+                          '@languagecode': 1041
+                    - '@id': '{77ca9713-8ac1-4bb3-9e32-dd5b84909790}'
+                      '@showlabel': true
+                      '@locklevel': 0
+                      labels:
+                        label:
+                          '@description': ''
+                          '@languagecode': 1041
+              - '@name': CardDetails
+                '@showlabel': false
+                '@showbar': false
+                '@columns': 1
+                '@id': '{42d5a066-b090-4776-b96f-026e672ce747}'
+                '@IsUserDefined': 0
+                labels:
+                  label:
+                    '@description': 詳細
+                    '@languagecode': 1041
+                rows:
+                  row:
+                    cell:
+                      '@id': '{7c720b39-7f5d-41cf-965b-5f985e1de767}'
+                      '@showlabel': true
+                      '@locklevel': 0
+                      labels:
+                        label:
+                          '@description': Sales Title
+                          '@languagecode': 1041
+                      control:
+                        '@id': tg_salestitle
+                        '@classid': '{4273EDBD-AC1D-40d3-9FB2-095C621B552D}'
+                        '@datafieldname': tg_salestitle
+                        '@disabled': false
+              - '@name': CardFooter
+                '@showlabel': false
+                '@columns': 1111
+                '@showbar': false
+                '@id': '{2c4a6d2f-b01d-4d97-858b-a7ec36e2cfdf}'
+                '@IsUserDefined': 0
+                labels:
+                  label:
+                    '@description': フッター
+                    '@languagecode': 1041
+                rows:
+                  row:
+                    cell:
+                    - '@id': '{4caebf07-1459-4e6f-9e59-c41ed0ba3090}'
+                      '@showlabel': true
+                      '@locklevel': 0
+                      labels:
+                        label:
+                          '@description': 所有者
+                          '@languagecode': 1041
+                      control:
+                        '@id': ownerid
+                        '@classid': '{270BD3DB-D9AF-4782-9025-509E298DEC0A}'
+                        '@datafieldname': ownerid
+                        '@disabled': false
+                    - '@id': '{d905e72d-30cb-49ba-abb2-aded5114f538}'
+                      '@showlabel': true
+                      '@locklevel': 0
+                      labels:
+                        label:
+                          '@description': 作成日
+                          '@languagecode': 1041
+                      control:
+                        '@id': createdon
+                        '@classid': '{270BD3DB-D9AF-4782-9025-509E298DEC0A}'
+                        '@datafieldname': createdon
+                        '@disabled': false
+                    - '@id': '{52cab7b0-791d-44f4-814e-deb5990c38e9}'
+                      '@showlabel': true
+                      '@locklevel': 0
+                      labels:
+                        label:
+                          '@description': ''
+                          '@languagecode': 1041
+                    - '@id': '{fdac2689-be43-47b5-a75e-192406d71444}'
+                      '@showlabel': true
+                      '@locklevel': 0
+                      labels:
+                        label:
+                          '@description': ''
+                          '@languagecode': 1041
+  IsCustomizable: 1
+  CanBeDeleted: 1
+  LocalizedNames:
+    LocalizedName:
+      '@description': 情報
+      '@languagecode': 1041
+  Descriptions:
+    Description:
+      '@description': このエンティティ用のカード フォームです。
+      '@languagecode': 1041

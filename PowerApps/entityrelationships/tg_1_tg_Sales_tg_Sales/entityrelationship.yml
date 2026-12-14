@@ -1,0 +1,31 @@
+EntityRelationship:
+  '@Name': tg_1_tg_Sales_tg_Sales
+  EntityRelationshipType: OneToMany
+  IsCustomizable: 1
+  IntroducedVersion: 1.0.0.0
+  IsHierarchical: 0
+  ReferencingEntityName: tg_1
+  ReferencedEntityName: tg_Sales
+  CascadeAssign: NoCascade
+  CascadeDelete: RemoveLink
+  CascadeArchive: RemoveLink
+  CascadeReparent: NoCascade
+  CascadeShare: NoCascade
+  CascadeUnshare: NoCascade
+  CascadeRollupView: NoCascade
+  IsValidForAdvancedFind: 1
+  ReferencingAttributeName: tg_Sales
+  RelationshipDescription:
+    Descriptions:
+      Description:
+        '@description': ''
+        '@languagecode': 1041
+  EntityRelationshipRoles:
+    EntityRelationshipRole:
+    - NavPaneDisplayOption: UseCollectionName
+      NavPaneArea: Details
+      NavPaneOrder: 10000
+      NavigationPropertyName: tg_Sales
+      RelationshipRoleType: 1
+    - NavigationPropertyName: tg_1_tg_Sales_tg_Sales
+      RelationshipRoleType: 0

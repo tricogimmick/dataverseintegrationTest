@@ -1,0 +1,60 @@
+systemform:
+  formid: '{925ce84c-6cd8-4693-b91b-2ea78948ad21}'
+  IntroducedVersion: 1.0
+  FormPresentation: 1
+  FormActivationState: 1
+  form:
+    tabs:
+      tab:
+        '@verticallayout': true
+        '@id': '{94f44422-4a18-41de-857f-16649830cd7b}'
+        '@IsUserDefined': 1
+        labels:
+          label:
+            '@description': 全般
+            '@languagecode': 1041
+        columns:
+          column:
+            '@width': 100%
+            sections:
+              section:
+                '@showlabel': false
+                '@showbar': false
+                '@IsUserDefined': 0
+                '@id': '{87c99891-84fb-4239-9279-9103a394c752}'
+                labels:
+                  label:
+                    '@description': 全般
+                    '@languagecode': 1041
+                rows:
+                  row:
+                  - cell:
+                      '@id': '{864876a3-3d38-43d8-88f3-83fc5ef4170e}'
+                      labels:
+                        label:
+                          '@description': 製品特性値
+                          '@languagecode': 1041
+                      control:
+                        '@id': tg_name
+                        '@classid': '{4273EDBD-AC1D-40d3-9FB2-095C621B552D}'
+                        '@datafieldname': tg_name
+                  - cell:
+                      '@id': '{00a1f08c-5611-4a73-a232-c019b6b514f2}'
+                      labels:
+                        label:
+                          '@description': 所有者
+                          '@languagecode': 1041
+                      control:
+                        '@id': ownerid
+                        '@classid': '{270BD3DB-D9AF-4782-9025-509E298DEC0A}'
+                        '@datafieldname': ownerid
+  IsCustomizable: 1
+  CanBeDeleted: 1
+  LocalizedNames:
+    LocalizedName:
+      '@description': 情報
+      '@languagecode': 1041
+  Descriptions:
+    Description:
+      '@description': このエンティティ用のフォームです。
+      '@languagecode': 1041

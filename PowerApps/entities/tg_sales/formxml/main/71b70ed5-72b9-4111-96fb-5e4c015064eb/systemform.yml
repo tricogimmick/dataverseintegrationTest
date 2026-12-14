@@ -1,0 +1,641 @@
+systemform:
+  formid: '{71b70ed5-72b9-4111-96fb-5e4c015064eb}'
+  IntroducedVersion: 1.0
+  FormPresentation: 1
+  FormActivationState: 1
+  form:
+    '@headerdensity': HighWithControls
+    tabs:
+      tab:
+        '@verticallayout': true
+        '@id': '{584731a6-de8f-453f-a065-15dda8101819}'
+        '@IsUserDefined': 1
+        labels:
+          label:
+            '@description': 全般
+            '@languagecode': 1041
+        columns:
+          column:
+            '@width': 100%
+            sections:
+              section:
+              - '@showlabel': false
+                '@showbar': false
+                '@IsUserDefined': 0
+                '@id': '{52d79f79-401f-41fb-b774-a00c7235d153}'
+                labels:
+                  label:
+                    '@description': 全般
+                    '@languagecode': 1041
+                rows:
+                  row:
+                  - cell:
+                      '@id': '{022a9fe1-8b99-46ac-9f97-8ea15945f9b9}'
+                      labels:
+                        label:
+                          '@description': Sales Title
+                          '@languagecode': 1041
+                      control:
+                        '@id': tg_salestitle
+                        '@classid': '{4273EDBD-AC1D-40d3-9FB2-095C621B552D}'
+                        '@datafieldname': tg_salestitle
+                  - cell:
+                      '@id': '{f096784c-6986-4708-a2eb-2319d275b166}'
+                      '@colspan': 1
+                      '@rowspan': 1
+                      labels:
+                        label:
+                          '@description': Sales Date
+                          '@languagecode': 1041
+                      control:
+                        '@id': tg_salesdate
+                        '@classid': '{5b773807-9fb2-42db-97c3-7a91eff8adff}'
+                        '@datafieldname': tg_salesdate
+                  - cell:
+                      '@id': '{841d9e46-68d8-44e9-b2a3-84ceef7b6560}'
+                      '@locklevel': 0
+                      '@colspan': 1
+                      '@rowspan': 1
+                      labels:
+                        label:
+                          '@description': NewColumn
+                          '@languagecode': 1041
+                      control:
+                        '@id': tg_newcolumn
+                        '@classid': '{4273EDBD-AC1D-40D3-9FB2-095C621B552D}'
+                        '@datafieldname': tg_newcolumn
+                        '@disabled': false
+              - '@name': null_section_3
+                '@id': 69e9636d-67bf-4a61-9e81-d31b9d435eed
+                '@IsUserDefined': 0
+                '@locklevel': 0
+                '@showlabel': false
+                '@showbar': false
+                '@layout': varwidth
+                '@celllabelalignment': Left
+                '@celllabelposition': Left
+                '@columns': 1
+                '@labelwidth': 115
+                labels:
+                  label:
+                    '@description': 新しいセクション
+                    '@languagecode': 1041
+                rows:
+                  row:
+                  - 
+                  - cell:
+                      '@locklevel': 0
+                      '@id': '{fe69c463-5df8-4788-ae15-62f178f8fefa}'
+                      '@rowspan': 4
+                      '@colspan': 1
+                      '@auto': false
+                      '@showlabel': false
+                      labels:
+                        label:
+                          '@description': New SG control 1782197453018
+                          '@languagecode': 1041
+                      control:
+                        '@indicationOfSubgrid': true
+                        '@id': Subgrid_new_1
+                        '@classid': '{F9A8A302-114E-466A-B582-6771B2AE0D92}'
+                        '@uniqueid': '{acffe2b4-1f68-4867-b02b-c8cc713e4f4d}'
+                        parameters:
+                          RecordsPerPage: 4
+                          AutoExpand: Fixed
+                          EnableQuickFind: false
+                          EnableViewPicker: false
+                          EnableChartPicker: true
+                          ChartGridMode: All
+                          RelationshipName: tg_1_tg_Sales_tg_Sales
+                          TargetEntityType: tg_1
+                          ViewId: '{fd4f9b09-d66f-4b7e-bf81-8d77904fc044}'
+                          ViewIds: '{fd4f9b09-d66f-4b7e-bf81-8d77904fc044}'
+                  - 
+                  - 
+                  - 
+    header:
+      '@id': '{920127d9-dff3-4b29-ac20-04c9fe64830f}'
+      '@celllabelposition': Top
+      '@columns': 111
+      '@labelwidth': 115
+      '@celllabelalignment': Left
+      rows:
+        row:
+          cell:
+          - '@id': '{d963edc2-e168-4ad1-bddc-cc7fd78e4b4e}'
+            '@showlabel': false
+            labels:
+              label:
+                '@description': ''
+                '@languagecode': 1041
+          - '@id': '{2683a282-03d0-4d36-9a76-0ba44188d2cf}'
+            '@showlabel': false
+            labels:
+              label:
+                '@description': ''
+                '@languagecode': 1041
+          - '@id': '{2682bd8c-3355-46cb-8da7-a218dbde38a6}'
+            '@showlabel': false
+            labels:
+              label:
+                '@description': ''
+                '@languagecode': 1041
+          - '@id': '{744561cf-5cc2-461a-9196-f29d2117b5a8}'
+            '@colspan': 1
+            '@rowspan': 1
+            labels:
+              label:
+                '@description': 所有者
+                '@languagecode': 1041
+            control:
+              '@id': header_ownerid
+              '@classid': '{270BD3DB-D9AF-4782-9025-509E298DEC0A}'
+              '@datafieldname': ownerid
+    footer:
+      '@id': '{24ce14ec-73c7-41b0-9c38-417ecca2e8f5}'
+      '@celllabelposition': Top
+      '@columns': 111
+      '@labelwidth': 115
+      '@celllabelalignment': Left
+      rows:
+        row:
+          cell:
+          - '@id': '{16c7a68c-43b2-4afc-a7bf-619454fa7024}'
+            '@showlabel': false
+            labels:
+              label:
+                '@description': ''
+                '@languagecode': 1041
+          - '@id': '{d3fa0ecb-5e03-4605-b189-e567fed1f175}'
+            '@showlabel': false
+            labels:
+              label:
+                '@description': ''
+                '@languagecode': 1041
+          - '@id': '{f4798f53-96fe-46cc-8c83-6eab9b7e0cd0}'
+            '@showlabel': false
+            labels:
+              label:
+                '@description': ''
+                '@languagecode': 1041
+    DisplayConditions:
+      '@Order': 0
+      '@FallbackForm': true
+      Everyone: 
+    controlDescriptions:
+      controlDescription:
+        '@forControl': '{acffe2b4-1f68-4867-b02b-c8cc713e4f4d}'
+        customControl:
+        - '@id': '{E7A81278-8635-4D9E-8D4D-59480B391C5B}'
+          parameters:
+            RecordsPerPage: 4
+            AutoExpand: Fixed
+            EnableQuickFind: false
+            EnableViewPicker: false
+            EnableChartPicker: true
+            ChartGridMode: All
+            RelationshipName: tg_1_tg_Sales_tg_Sales
+            TargetEntityType: tg_1
+            ViewId: '{fd4f9b09-d66f-4b7e-bf81-8d77904fc044}'
+            ViewIds: '{fd4f9b09-d66f-4b7e-bf81-8d77904fc044}'
+        - '@formFactor': 0
+          '@name': Microsoft.PowerApps.PowerAppsOneGrid
+          parameters:
+            data-set:
+            - '@name': Items
+              ViewId: '{fd4f9b09-d66f-4b7e-bf81-8d77904fc044}'
+              TargetEntityType: tg_1
+              IsUserView: false
+              EnableViewPicker: false
+              RelationshipName: tg_1_tg_Sales_tg_Sales
+              FilteredViewIds: '{fd4f9b09-d66f-4b7e-bf81-8d77904fc044}'
+            - '@name': ChildItems
+              ViewId: '{fd4f9b09-d66f-4b7e-bf81-8d77904fc044}'
+              TargetEntityType: tg_1
+              IsUserView: false
+              ParentId: tg_sales
+            EnableEditing:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            DisableChildItemsEditing:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            HeadlessRendering:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnableFiltering:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            EnableSorting:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            EnableGrouping:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnableAggregation:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnableColumnMoving:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnableMultipleSelection:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            EnableRangeSelection:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            EnableJumpBar:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnablePagination:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnableDropdownColor:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnableStatusIcons:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            EnableTypeIcons:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            NavigationTypesAllowed:
+              '@type': Enum
+              '@static': true
+              '#text': all
+            ReflowBehavior:
+              '@type': Enum
+              '@static': true
+              '#text': Reflow
+            ShowAvatar:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            ShowColumnNamesForListView:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnableBandedRowsForListView:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            NumberOfListColumns:
+              '@type': Whole.None
+              '@static': true
+              '#text': 3
+            ShowFooter:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            ShowColumnHeaders:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            ContextualLookupColumnFilters:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            LookupFilterBeginsWith:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            UseFirstColumnForLookupEdits:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            DateTimeFormat:
+              '@type': Enum
+              '@static': true
+              '#text': none
+            DateOnlyFormat:
+              '@type': Enum
+              '@static': true
+              '#text': none
+            EnableStatusColumn:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+        - '@formFactor': 2
+          '@name': Microsoft.PowerApps.PowerAppsOneGrid
+          parameters:
+            data-set:
+            - '@name': Items
+              ViewId: '{fd4f9b09-d66f-4b7e-bf81-8d77904fc044}'
+              TargetEntityType: tg_1
+              IsUserView: false
+              EnableViewPicker: false
+              RelationshipName: tg_1_tg_Sales_tg_Sales
+              FilteredViewIds: '{fd4f9b09-d66f-4b7e-bf81-8d77904fc044}'
+            - '@name': ChildItems
+              ViewId: '{fd4f9b09-d66f-4b7e-bf81-8d77904fc044}'
+              TargetEntityType: tg_1
+              IsUserView: false
+              ParentId: tg_sales
+            EnableEditing:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            DisableChildItemsEditing:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            HeadlessRendering:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnableFiltering:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            EnableSorting:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            EnableGrouping:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnableAggregation:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnableColumnMoving:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnableMultipleSelection:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            EnableRangeSelection:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            EnableJumpBar:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnablePagination:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnableDropdownColor:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnableStatusIcons:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            EnableTypeIcons:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            NavigationTypesAllowed:
+              '@type': Enum
+              '@static': true
+              '#text': all
+            ReflowBehavior:
+              '@type': Enum
+              '@static': true
+              '#text': Reflow
+            ShowAvatar:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            ShowColumnNamesForListView:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnableBandedRowsForListView:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            NumberOfListColumns:
+              '@type': Whole.None
+              '@static': true
+              '#text': 3
+            ShowFooter:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            ShowColumnHeaders:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            ContextualLookupColumnFilters:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            LookupFilterBeginsWith:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            UseFirstColumnForLookupEdits:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            DateTimeFormat:
+              '@type': Enum
+              '@static': true
+              '#text': none
+            DateOnlyFormat:
+              '@type': Enum
+              '@static': true
+              '#text': none
+            EnableStatusColumn:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+        - '@formFactor': 1
+          '@name': Microsoft.PowerApps.PowerAppsOneGrid
+          parameters:
+            data-set:
+            - '@name': Items
+              ViewId: '{fd4f9b09-d66f-4b7e-bf81-8d77904fc044}'
+              TargetEntityType: tg_1
+              IsUserView: false
+              EnableViewPicker: false
+              RelationshipName: tg_1_tg_Sales_tg_Sales
+              FilteredViewIds: '{fd4f9b09-d66f-4b7e-bf81-8d77904fc044}'
+            - '@name': ChildItems
+              ViewId: '{fd4f9b09-d66f-4b7e-bf81-8d77904fc044}'
+              TargetEntityType: tg_1
+              IsUserView: false
+              ParentId: tg_sales
+            EnableEditing:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            DisableChildItemsEditing:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            HeadlessRendering:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnableFiltering:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            EnableSorting:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            EnableGrouping:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnableAggregation:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnableColumnMoving:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnableMultipleSelection:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            EnableRangeSelection:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            EnableJumpBar:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnablePagination:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnableDropdownColor:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnableStatusIcons:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            EnableTypeIcons:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            NavigationTypesAllowed:
+              '@type': Enum
+              '@static': true
+              '#text': all
+            ReflowBehavior:
+              '@type': Enum
+              '@static': true
+              '#text': Reflow
+            ShowAvatar:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            ShowColumnNamesForListView:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnableBandedRowsForListView:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            NumberOfListColumns:
+              '@type': Whole.None
+              '@static': true
+              '#text': 3
+            ShowFooter:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            ShowColumnHeaders:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            ContextualLookupColumnFilters:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            LookupFilterBeginsWith:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            UseFirstColumnForLookupEdits:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            DateTimeFormat:
+              '@type': Enum
+              '@static': true
+              '#text': none
+            DateOnlyFormat:
+              '@type': Enum
+              '@static': true
+              '#text': none
+            EnableStatusColumn:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+    formLibraries:
+      Library:
+      - '@name': tg_test1
+        '@libraryUniqueId': '{cac4e5bb-24e1-48b5-895a-54a67af7a0a6}'
+      - '@name': tg_common.js
+        '@libraryUniqueId': '{3c288607-c640-4b04-b6e6-177bb9bd4ba7}'
+      - '@name': tg_test.js
+        '@libraryUniqueId': '{8fe0f585-bafc-40ab-8f91-8132a6969f12}'
+    events:
+      event:
+      - '@name': onchange
+        '@application': false
+        '@active': false
+        '@relationship': ''
+        '@control': Subgrid_new_1
+        '@attribute': tg_salestype
+        Handlers:
+          Handler:
+            '@functionName': muFunc1
+            '@libraryName': tg_test1
+            '@handlerUniqueId': '{62121363-ed46-4d00-80d5-86bd4b448b8c}'
+            '@enabled': true
+            '@parameters': ''
+            '@passExecutionContext': true
+      - '@name': onload
+        '@application': false
+        '@active': false
+        Handlers:
+          Handler:
+            '@functionName': TestFunc
+            '@libraryName': tg_test.js
+            '@handlerUniqueId': '{f9e60f00-c68e-40cc-b04f-8a14778b01ba}'
+            '@enabled': true
+            '@parameters': ''
+            '@passExecutionContext': true
+  IsCustomizable: 1
+  CanBeDeleted: 1
+  LocalizedNames:
+    LocalizedName:
+      '@description': 情報
+      '@languagecode': 1041
+  Descriptions:
+    Description:
+      '@description': このエンティティ用のフォームです。
+      '@languagecode': 1041

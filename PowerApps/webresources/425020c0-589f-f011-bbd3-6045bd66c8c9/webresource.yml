@@ -1,0 +1,13 @@
+WebResource:
+  WebResourceId: '{425020c0-589f-f011-bbd3-6045bd66c8c9}'
+  Name: tg_sample
+  DisplayName: sample
+  LanguageCode: 0
+  WebResourceType: 3
+  IntroducedVersion: 1.0.0.0
+  IsEnabledForMobileClient: 0
+  IsAvailableForMobileOffline: 0
+  IsCustomizable: 1
+  CanBeDeleted: 1
+  IsHidden: 0
+  FileName: /webresources/425020c0-589f-f011-bbd3-6045bd66c8c9/tg_sample425020C0-589F-F011-BBD3-6045BD66C8C9.js

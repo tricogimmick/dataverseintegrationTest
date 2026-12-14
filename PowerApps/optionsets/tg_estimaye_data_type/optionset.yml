@@ -1,0 +1,95 @@
+optionset:
+  '@Name': tg_estimaye_data_type
+  '@localizedName': データ区分
+  OptionSetType: picklist
+  IsGlobal: 1
+  IntroducedVersion: 1.0.0.0
+  IsCustomizable: 1
+  ExternalTypeName: ''
+  displaynames:
+    displayname:
+      '@description': データ区分
+      '@languagecode': 1041
+  Descriptions:
+    Description:
+      '@description': ''
+      '@languagecode': 1041
+  options:
+    option:
+    - '@value': 0
+      '@ExternalValue': ''
+      '@IsHidden': 0
+      labels:
+        label:
+          '@description': 手入力
+          '@languagecode': 1041
+      Descriptions:
+        Description:
+          '@description': ''
+          '@languagecode': 1041
+    - '@value': 1
+      '@ExternalValue': ''
+      '@IsHidden': 0
+      labels:
+        label:
+          '@description': 基本サービス
+          '@languagecode': 1041
+      Descriptions:
+        Description:
+          '@description': ''
+          '@languagecode': 1041
+    - '@value': 2
+      '@ExternalValue': ''
+      '@IsHidden': 0
+      labels:
+        label:
+          '@description': 基本サービス特性
+          '@languagecode': 1041
+      Descriptions:
+        Description:
+          '@description': ''
+          '@languagecode': 1041
+    - '@value': 3
+      '@ExternalValue': ''
+      '@IsHidden': 0
+      labels:
+        label:
+          '@description': オプションサービス
+          '@languagecode': 1041
+      Descriptions:
+        Description:
+          '@description': ''
+          '@languagecode': 1041
+    - '@value': 4
+      '@ExternalValue': ''
+      '@IsHidden': 0
+      labels:
+        label:
+          '@description': 手数料
+          '@languagecode': 1041
+      Descriptions:
+        Description:
+          '@description': ''
+          '@languagecode': 1041
+    - '@value': 5
+      '@ExternalValue': ''
+      '@IsHidden': 0
+      labels:
+        label:
+          '@description': 手数料特性
+          '@languagecode': 1041
+      Descriptions:
+        Description:
+          '@description': ''
+          '@languagecode': 1041
+    - '@value': 6
+      '@ExternalValue': ''
+      '@IsHidden': 0
+      labels:
+        label:
+          '@description': 手数料オプション
+          '@languagecode': 1041
+      Descriptions:
+        Description:
+          '@description': ''
+          '@languagecode': 1041

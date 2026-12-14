@@ -1,0 +1,48 @@
+savedquery:
+  IsCustomizable: 1
+  CanBeDeleted: 0
+  isquickfindquery: 0
+  isprivate: 0
+  isdefault: 1
+  savedqueryid: '{b3440bf4-5d24-4301-86d8-6adbf389584f}'
+  layoutxml:
+    grid:
+      '@name': resultset
+      '@jump': tg_salestitle
+      '@select': 1
+      '@icon': 1
+      '@preview': 1
+      row:
+        '@name': result
+        '@id': tg_salesid
+        cell:
+        - '@name': tg_salestitle
+          '@width': 300
+        - '@name': tg_salesdate
+          '@width': 150
+  querytype: 0
+  fetchxml:
+    fetch:
+      '@version': 1.0
+      '@mapping': logical
+      entity:
+        '@name': tg_sales
+        attribute:
+        - '@name': tg_salesid
+        - '@name': tg_salestitle
+        - '@name': createdon
+        - '@name': tg_salesdate
+        order:
+          '@attribute': tg_salestitle
+          '@descending': false
+        filter:
+          '@type': and
+          condition:
+            '@attribute': statecode
+            '@operator': eq
+            '@value': 0
+  IntroducedVersion: 1.0
+  LocalizedNames:
+    LocalizedName:
+      '@description': アクティブなSales
+      '@languagecode': 1041

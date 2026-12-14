@@ -1,0 +1,87 @@
+savedquery:
+  IsCustomizable: 1
+  CanBeDeleted: 1
+  isquickfindquery: 0
+  isprivate: 0
+  isdefault: 0
+  savedqueryid: '{a05dbef4-9f9e-f011-bbd3-6045bd66c8c9}'
+  layoutxml:
+    grid:
+      '@name': resultset
+      '@jump': tg_name
+      '@select': 1
+      '@icon': 1
+      '@preview': 1
+      row:
+        '@name': result
+        '@id': tg_estimate_detailid
+        cell:
+        - '@name': tg_dispay_type
+          '@width': 100
+        - '@name': tg_seqno
+          '@width': 100
+        - '@name': tg_data_type
+          '@width': 110
+        - '@name': tg_product_name
+          '@width': 100
+        - '@name': tg_display_name
+          '@width': 124
+        - '@name': tg_name
+          '@width': 200
+        - '@name': tg_description
+          '@width': 100
+        - '@name': tg_quantity
+          '@width': 100
+        - '@name': tg_price_pattern
+          '@width': 124
+        - '@name': tg_sales_price
+          '@width': 100
+        - '@name': tg_unit_price
+          '@width': 100
+        - '@name': tg_discount_rate
+          '@width': 100
+        - '@name': tg_cost_price
+          '@width': 100
+        - '@name': tg_cost_price_with_oh
+          '@width': 111
+        - '@name': tg_profit
+          '@width': 100
+        - '@name': tg_sales_profit
+          '@width': 100
+        - '@name': tg_profit_rate
+          '@width': 100
+        - '@name': tg_contract_period_gor_calculate
+          '@width': 208
+  querytype: 0
+  fetchxml:
+    fetch:
+      '@version': 1.0
+      '@output-format': xml-platform
+      '@mapping': logical
+      entity:
+        '@name': tg_estimate_detail
+        attribute:
+        - '@name': tg_name
+        - '@name': tg_estimate_detailid
+        - '@name': tg_dispay_type
+        - '@name': tg_seqno
+        - '@name': tg_data_type
+        - '@name': tg_product_name
+        - '@name': tg_display_name
+        - '@name': tg_description
+        - '@name': tg_quantity
+        - '@name': tg_sales_price
+        - '@name': tg_unit_price
+        - '@name': tg_discount_rate
+        - '@name': tg_cost_price
+        - '@name': tg_cost_price_with_oh
+        - '@name': tg_profit
+        - '@name': tg_sales_profit
+        - '@name': tg_profit_rate
+        - '@name': tg_contract_period_gor_calculate
+        - '@name': tg_price_pattern
+  IntroducedVersion: 1.0.0.0
+  LocalizedNames:
+    LocalizedName:
+      '@description': 見積サブグリッド
+      '@languagecode': 1041

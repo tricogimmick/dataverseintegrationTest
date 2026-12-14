@@ -1,0 +1,57 @@
+savedquery:
+  IsCustomizable: 1
+  CanBeDeleted: 0
+  isquickfindquery: 0
+  isprivate: 0
+  isdefault: 1
+  savedqueryid: '{fd4f9b09-d66f-4b7e-bf81-8d77904fc044}'
+  layoutxml:
+    grid:
+      '@name': resultset
+      '@jump': tg_salesitem
+      '@select': 1
+      '@icon': 1
+      '@preview': 1
+      row:
+        '@name': result
+        '@id': tg_1id
+        cell:
+        - '@name': tg_salesitem
+          '@width': 300
+        - '@name': tg_salestype
+          '@width': 114
+        - '@name': tg_quantity
+          '@width': 150
+        - '@name': tg_prrice
+          '@width': 150
+        - '@name': tg_amount
+          '@width': 150
+  querytype: 0
+  fetchxml:
+    fetch:
+      '@version': 1.0
+      '@mapping': logical
+      entity:
+        '@name': tg_1
+        attribute:
+        - '@name': tg_1id
+        - '@name': tg_salesitem
+        - '@name': createdon
+        - '@name': tg_quantity
+        - '@name': tg_prrice
+        - '@name': tg_amount
+        - '@name': tg_salestype
+        order:
+          '@attribute': tg_salesitem
+          '@descending': false
+        filter:
+          '@type': and
+          condition:
+            '@attribute': statecode
+            '@operator': eq
+            '@value': 0
+  IntroducedVersion: 1.0
+  LocalizedNames:
+    LocalizedName:
+      '@description': アクティブなテーブル1
+      '@languagecode': 1041

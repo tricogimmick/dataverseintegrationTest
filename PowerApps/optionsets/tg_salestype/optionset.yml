@@ -1,0 +1,40 @@
+optionset:
+  '@Name': tg_salestype
+  '@localizedName': Sales Type
+  OptionSetType: picklist
+  IsGlobal: 1
+  IntroducedVersion: 1.0.0.0
+  IsCustomizable: 1
+  ExternalTypeName: ''
+  displaynames:
+    displayname:
+      '@description': Sales Type
+      '@languagecode': 1041
+  Descriptions:
+    Description:
+      '@description': ''
+      '@languagecode': 1041
+  options:
+    option:
+    - '@value': 126750000
+      '@ExternalValue': ''
+      '@IsHidden': 0
+      labels:
+        label:
+          '@description': Sales
+          '@languagecode': 1041
+      Descriptions:
+        Description:
+          '@description': ''
+          '@languagecode': 1041
+    - '@value': 126750001
+      '@ExternalValue': ''
+      '@IsHidden': 0
+      labels:
+        label:
+          '@description': Return
+          '@languagecode': 1041
+      Descriptions:
+        Description:
+          '@description': ''
+          '@languagecode': 1041

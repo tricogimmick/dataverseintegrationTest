@@ -1,0 +1,47 @@
+savedquery:
+  IsCustomizable: 1
+  CanBeDeleted: 0
+  isquickfindquery: 0
+  isprivate: 0
+  isdefault: 1
+  savedqueryid: '{13d88090-aa7c-499a-90ea-549fa2be253c}'
+  layoutxml:
+    grid:
+      '@name': tg_estimate_details
+      '@jump': tg_name
+      '@select': 1
+      '@icon': 1
+      '@preview': 1
+      row:
+        '@name': tg_estimate_detail
+        '@id': tg_estimate_detailid
+        cell:
+        - '@name': tg_name
+          '@width': 300
+        - '@name': createdon
+          '@width': 125
+  querytype: 2
+  fetchxml:
+    fetch:
+      '@version': 1.0
+      '@mapping': logical
+      entity:
+        '@name': tg_estimate_detail
+        attribute:
+        - '@name': tg_estimate_detailid
+        - '@name': tg_name
+        - '@name': createdon
+        order:
+          '@attribute': tg_name
+          '@descending': false
+        filter:
+          '@type': and
+          condition:
+            '@attribute': statecode
+            '@operator': eq
+            '@value': 0
+  IntroducedVersion: 1.0
+  LocalizedNames:
+    LocalizedName:
+      '@description': 見積明細関連ビュー
+      '@languagecode': 1041

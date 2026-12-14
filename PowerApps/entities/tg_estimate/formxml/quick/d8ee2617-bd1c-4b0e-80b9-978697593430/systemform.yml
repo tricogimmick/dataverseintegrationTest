@@ -1,0 +1,56 @@
+systemform:
+  formid: '{d8ee2617-bd1c-4b0e-80b9-978697593430}'
+  IntroducedVersion: 1.0
+  FormPresentation: 1
+  FormActivationState: 1
+  form:
+    tabs:
+      tab:
+        '@verticallayout': true
+        '@id': '{d204c205-ff56-488b-8bc8-89e0073ac796}'
+        '@IsUserDefined': 1
+        labels:
+          label:
+            '@description': ''
+            '@languagecode': 1041
+        columns:
+          column:
+            '@width': 100%
+            sections:
+              section:
+                '@showlabel': false
+                '@showbar': false
+                '@IsUserDefined': 0
+                '@id': '{41f8bd9b-9647-4d0c-9997-eebf7ef17edd}'
+                labels:
+                  label:
+                    '@description': 全般
+                    '@languagecode': 1041
+                rows:
+                  row:
+                  - cell:
+                      '@id': '{78286be2-8f2d-4f08-a4df-13699c6a81ff}'
+                      labels:
+                        label:
+                          '@description': 見積番号
+                          '@languagecode': 1041
+                      control:
+                        '@id': tg_estimate_no
+                        '@classid': '{4273EDBD-AC1D-40d3-9FB2-095C621B552D}'
+                        '@datafieldname': tg_estimate_no
+                  - cell:
+                      '@id': '{d0d0fd13-2928-4575-9185-5b69aa93d617}'
+                      labels:
+                        label:
+                          '@description': 所有者
+                          '@languagecode': 1041
+                      control:
+                        '@id': ownerid
+                        '@classid': '{270BD3DB-D9AF-4782-9025-509E298DEC0A}'
+                        '@datafieldname': ownerid
+  IsCustomizable: 1
+  CanBeDeleted: 1
+  LocalizedNames:
+    LocalizedName:
+      '@description': 情報
+      '@languagecode': 1041

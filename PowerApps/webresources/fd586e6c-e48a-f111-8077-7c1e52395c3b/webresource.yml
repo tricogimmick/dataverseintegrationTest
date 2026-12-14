@@ -1,0 +1,13 @@
+WebResource:
+  WebResourceId: '{fd586e6c-e48a-f111-8077-7c1e52395c3b}'
+  Name: tg_common.js
+  DisplayName: tg_common.js
+  LanguageCode: 0
+  WebResourceType: 3
+  IntroducedVersion: 1.0.0.0
+  IsEnabledForMobileClient: 0
+  IsAvailableForMobileOffline: 0
+  IsCustomizable: 1
+  CanBeDeleted: 1
+  IsHidden: 0
+  FileName: /webresources/fd586e6c-e48a-f111-8077-7c1e52395c3b/tg_commonjsFD586E6C-E48A-F111-8077-7C1E52395C3B.js

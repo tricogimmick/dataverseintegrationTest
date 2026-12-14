@@ -1,0 +1,44 @@
+AppModuleSiteMap:
+  SiteMapUniqueName: tg_Sales
+  EnableCollapsibleGroups: False
+  ShowHome: True
+  ShowPinned: True
+  ShowRecents: True
+  SiteMap:
+    '@IntroducedVersion': 7.0.0.0
+    Area:
+      '@Id': area_b28c419c
+      '@ResourceId': SitemapDesigner.NewTitle
+      '@DescriptionResourceId': SitemapDesigner.NewTitle
+      '@ShowGroups': true
+      '@IntroducedVersion': 7.0.0.0
+      Titles:
+        Title:
+          '@LCID': 1041
+          '@Title': エリア 1
+      Group:
+        '@Id': group_8a0d365d
+        '@ResourceId': SitemapDesigner.NewGroup
+        '@DescriptionResourceId': SitemapDesigner.NewGroup
+        '@IntroducedVersion': 7.0.0.0
+        '@IsProfile': false
+        '@ToolTipResourseId': SitemapDesigner.Unknown
+        SubArea:
+        - '@Id': subarea_3076f7f9
+          '@Icon': /_imgs/imagestrips/transparent_spacer.gif
+          '@Entity': tg_estimate
+          '@Client': All,Outlook,OutlookLaptopClient,OutlookWorkstationClient,Web
+          '@AvailableOffline': true
+          '@PassParams': false
+          '@Sku': All,OnPremise,Live,SPLA
+        - '@Id': subarea_11a1c455
+          '@Icon': /_imgs/imagestrips/transparent_spacer.gif
+          '@Entity': tg_sales
+          '@Client': All,Outlook,OutlookLaptopClient,OutlookWorkstationClient,Web
+          '@AvailableOffline': true
+          '@PassParams': false
+          '@Sku': All,OnPremise,Live,SPLA
+  LocalizedNames:
+    LocalizedName:
+      '@description': Sales
+      '@languagecode': 1041

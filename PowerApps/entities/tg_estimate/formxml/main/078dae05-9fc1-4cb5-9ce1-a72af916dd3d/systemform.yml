@@ -1,0 +1,349 @@
+systemform:
+  formid: '{078dae05-9fc1-4cb5-9ce1-a72af916dd3d}'
+  IntroducedVersion: 1.0
+  FormPresentation: 1
+  FormActivationState: 1
+  form:
+    '@headerdensity': HighWithControls
+    tabs:
+      tab:
+        '@verticallayout': true
+        '@id': '{9cde5f24-9e99-4446-8f26-ab06a89da08e}'
+        '@IsUserDefined': 1
+        labels:
+          label:
+            '@description': 全般
+            '@languagecode': 1041
+        columns:
+          column:
+            '@width': 100%
+            sections:
+              section:
+              - '@showlabel': false
+                '@showbar': false
+                '@IsUserDefined': 0
+                '@id': '{c6e8b0b7-f0f7-4844-b6aa-3ef4bafd6dca}'
+                '@name': generalSection
+                labels:
+                  label:
+                    '@description': 全般
+                    '@languagecode': 1041
+                rows:
+                  row:
+                    cell:
+                      '@id': '{14e13f42-b297-4965-abb6-0d8872da46a0}'
+                      labels:
+                        label:
+                          '@description': 見積番号
+                          '@languagecode': 1041
+                      control:
+                        '@id': tg_estimate_no
+                        '@classid': '{4273EDBD-AC1D-40d3-9FB2-095C621B552D}'
+                        '@datafieldname': tg_estimate_no
+              - '@name': null_section_3
+                '@id': ffeeaa06-8db9-484b-b0d3-f2cfa16acd14
+                '@IsUserDefined': 0
+                '@locklevel': 0
+                '@showlabel': false
+                '@showbar': false
+                '@layout': varwidth
+                '@celllabelalignment': Left
+                '@celllabelposition': Left
+                '@columns': 1
+                '@labelwidth': 115
+                labels:
+                  label:
+                    '@description': 新しいセクション
+                    '@languagecode': 1041
+                rows:
+                  row:
+                  - 
+                  - cell:
+                      '@locklevel': 0
+                      '@id': '{dfdbe737-6a77-4637-b4f5-ecd2d5410c55}'
+                      '@rowspan': 4
+                      '@colspan': 1
+                      '@auto': true
+                      '@showlabel': false
+                      labels:
+                        label:
+                          '@description': New SG control 1759383904138
+                          '@languagecode': 1041
+                      control:
+                        '@indicationOfSubgrid': true
+                        '@id': Subgrid_new_1
+                        '@classid': '{F9A8A302-114E-466A-B582-6771B2AE0D92}'
+                        '@uniqueid': '{020773ce-95ae-4520-b1cc-d29f96507927}'
+                        parameters:
+                          RecordsPerPage: 4
+                          AutoExpand: Auto
+                          EnableQuickFind: false
+                          EnableViewPicker: false
+                          EnableChartPicker: true
+                          ChartGridMode: All
+                          RelationshipName: tg_estimate_tg_estimate_tg_estimate_detail
+                          TargetEntityType: tg_estimate_detail
+                          ViewId: '{A05DBEF4-9F9E-F011-BBD3-6045BD66C8C9}'
+                          ViewIds: '{88CD9395-9A90-4F51-A52F-612894EA6825},{A05DBEF4-9F9E-F011-BBD3-6045BD66C8C9}'
+                  - 
+                  - 
+                  - 
+    header:
+      '@id': '{1acb21de-c5e0-4c56-9c23-6ef0885080ac}'
+      '@celllabelposition': Top
+      '@columns': 111
+      '@labelwidth': 115
+      '@celllabelalignment': Left
+      rows:
+        row:
+          cell:
+          - '@id': '{d0c79b31-d2f5-409b-9a15-1ad86af7cd6f}'
+            '@showlabel': false
+            labels:
+              label:
+                '@description': ''
+                '@languagecode': 1041
+          - '@id': '{34769c58-3455-481e-81f6-3b7b95ef05e0}'
+            '@showlabel': false
+            labels:
+              label:
+                '@description': ''
+                '@languagecode': 1041
+          - '@id': '{d7d38011-8c8e-4bb8-88d4-a95b0af2aba1}'
+            '@showlabel': false
+            labels:
+              label:
+                '@description': ''
+                '@languagecode': 1041
+          - '@id': '{f67d98a7-f542-4fe8-87f9-f645276b5aba}'
+            '@colspan': 1
+            '@rowspan': 1
+            labels:
+              label:
+                '@description': 所有者
+                '@languagecode': 1041
+            control:
+              '@id': header_ownerid
+              '@classid': '{270BD3DB-D9AF-4782-9025-509E298DEC0A}'
+              '@datafieldname': ownerid
+    footer:
+      '@id': '{a66aa1c9-5498-47d3-a5d2-2f7921f132b3}'
+      '@celllabelposition': Top
+      '@columns': 111
+      '@labelwidth': 115
+      '@celllabelalignment': Left
+      rows:
+        row:
+          cell:
+          - '@id': '{6503c034-8d19-4303-8ef6-7f9611b1c699}'
+            '@showlabel': false
+            labels:
+              label:
+                '@description': ''
+                '@languagecode': 1041
+          - '@id': '{1d12462a-9668-4cca-9d9c-87d0ad96cf33}'
+            '@showlabel': false
+            labels:
+              label:
+                '@description': ''
+                '@languagecode': 1041
+          - '@id': '{8bce5c9d-90fa-4bf4-9af0-b73261690940}'
+            '@showlabel': false
+            labels:
+              label:
+                '@description': ''
+                '@languagecode': 1041
+    DisplayConditions:
+      '@Order': 0
+      '@FallbackForm': true
+      Everyone: 
+    controlDescriptions:
+      controlDescription:
+        '@forControl': '{020773ce-95ae-4520-b1cc-d29f96507927}'
+        customControl:
+        - '@id': '{E7A81278-8635-4D9E-8D4D-59480B391C5B}'
+          parameters:
+            RecordsPerPage: 4
+            AutoExpand: Auto
+            EnableQuickFind: false
+            EnableViewPicker: false
+            EnableChartPicker: true
+            ChartGridMode: All
+            RelationshipName: tg_estimate_tg_estimate_tg_estimate_detail
+            TargetEntityType: tg_estimate_detail
+            ViewId: '{A05DBEF4-9F9E-F011-BBD3-6045BD66C8C9}'
+            ViewIds: '{88CD9395-9A90-4F51-A52F-612894EA6825}'
+        - '@formFactor': 0
+          '@name': MscrmControls.Grid.GridControl
+          parameters:
+            data-set:
+            - '@name': Grid
+              ViewId: '{A05DBEF4-9F9E-F011-BBD3-6045BD66C8C9}'
+              TargetEntityType: tg_estimate_detail
+              IsUserView: false
+              EnableViewPicker: false
+              RelationshipName: tg_estimate_tg_estimate_tg_estimate_detail
+              FilteredViewIds: '{88CD9395-9A90-4F51-A52F-612894EA6825}'
+            - '@name': SubGrid
+              ViewId: '{a05dbef4-9f9e-f011-bbd3-6045bd66c8c9}'
+              TargetEntityType: tg_estimate_detail
+              IsUserView: false
+              SubGridParentId: tg_estimate
+            EnableGroupBy:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnableEditing:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            ReflowBehavior:
+              '@type': Enum
+              '@static': true
+              '#text': GridOnly
+            ListLayoutDirection:
+              '@type': Enum
+              '@static': true
+              '#text': Vertical
+            EnableSubGridAutoCollapse:
+              '@type': Enum
+              '@static': true
+              '#text': false
+            EnableFiltering:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            HideNestedGridColumnHeader:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnableJumpBar:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+        - '@formFactor': 2
+          '@name': MscrmControls.Grid.GridControl
+          parameters:
+            data-set:
+            - '@name': Grid
+              ViewId: '{A05DBEF4-9F9E-F011-BBD3-6045BD66C8C9}'
+              TargetEntityType: tg_estimate_detail
+              IsUserView: false
+              EnableViewPicker: false
+              RelationshipName: tg_estimate_tg_estimate_tg_estimate_detail
+              FilteredViewIds: '{88CD9395-9A90-4F51-A52F-612894EA6825}'
+            - '@name': SubGrid
+              ViewId: '{a05dbef4-9f9e-f011-bbd3-6045bd66c8c9}'
+              TargetEntityType: tg_estimate_detail
+              IsUserView: false
+              SubGridParentId: tg_estimate
+            EnableGroupBy:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnableEditing:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            ReflowBehavior:
+              '@type': Enum
+              '@static': true
+              '#text': GridOnly
+            ListLayoutDirection:
+              '@type': Enum
+              '@static': true
+              '#text': Vertical
+            EnableSubGridAutoCollapse:
+              '@type': Enum
+              '@static': true
+              '#text': false
+            EnableFiltering:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            HideNestedGridColumnHeader:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnableJumpBar:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+        - '@formFactor': 1
+          '@name': MscrmControls.Grid.GridControl
+          parameters:
+            data-set:
+            - '@name': Grid
+              ViewId: '{A05DBEF4-9F9E-F011-BBD3-6045BD66C8C9}'
+              TargetEntityType: tg_estimate_detail
+              IsUserView: false
+              EnableViewPicker: false
+              RelationshipName: tg_estimate_tg_estimate_tg_estimate_detail
+              FilteredViewIds: '{88CD9395-9A90-4F51-A52F-612894EA6825}'
+            - '@name': SubGrid
+              ViewId: '{a05dbef4-9f9e-f011-bbd3-6045bd66c8c9}'
+              TargetEntityType: tg_estimate_detail
+              IsUserView: false
+              SubGridParentId: tg_estimate
+            EnableGroupBy:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnableEditing:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            ReflowBehavior:
+              '@type': Enum
+              '@static': true
+              '#text': GridOnly
+            ListLayoutDirection:
+              '@type': Enum
+              '@static': true
+              '#text': Vertical
+            EnableSubGridAutoCollapse:
+              '@type': Enum
+              '@static': true
+              '#text': false
+            EnableFiltering:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+            HideNestedGridColumnHeader:
+              '@type': Enum
+              '@static': true
+              '#text': no
+            EnableJumpBar:
+              '@type': Enum
+              '@static': true
+              '#text': yes
+    formLibraries:
+      Library:
+        '@name': tg_sample
+        '@libraryUniqueId': '{81d9d83f-6ea9-469b-88bb-61e23ae4ac02}'
+    events:
+      event:
+        '@name': onchange
+        '@application': false
+        '@active': false
+        '@relationship': ''
+        '@control': Subgrid_new_1
+        '@attribute': tg_price_pattern
+        Handlers:
+          Handler:
+            '@functionName': onChangePricePattern
+            '@libraryName': tg_sample
+            '@handlerUniqueId': '{c87ea5fa-a7fb-442f-a9ad-77ec16090a6d}'
+            '@enabled': true
+            '@parameters': ''
+            '@passExecutionContext': true
+  IsCustomizable: 1
+  CanBeDeleted: 1
+  LocalizedNames:
+    LocalizedName:
+      '@description': 情報
+      '@languagecode': 1041
+  Descriptions:
+    Description:
+      '@description': このエンティティ用のフォームです。
+      '@languagecode': 1041

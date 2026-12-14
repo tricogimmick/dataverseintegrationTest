@@ -1,0 +1,73 @@
+optionset:
+  '@Name': tg_price_pattern_type
+  '@localizedName': 価格パターン
+  OptionSetType: picklist
+  IsGlobal: 1
+  IntroducedVersion: 1.0.0.0
+  IsCustomizable: 1
+  ExternalTypeName: ''
+  displaynames:
+    displayname:
+      '@description': 価格パターン
+      '@languagecode': 1041
+  Descriptions:
+    Description:
+      '@description': ''
+      '@languagecode': 1041
+  options:
+    option:
+    - '@value': 0
+      '@ExternalValue': ''
+      '@IsHidden': 0
+      labels:
+        label:
+          '@description': 定価
+          '@languagecode': 1041
+      Descriptions:
+        Description:
+          '@description': ''
+          '@languagecode': 1041
+    - '@value': 1
+      '@ExternalValue': ''
+      '@IsHidden': 0
+      labels:
+        label:
+          '@description': 5%割引
+          '@languagecode': 1041
+      Descriptions:
+        Description:
+          '@description': ''
+          '@languagecode': 1041
+    - '@value': 2
+      '@ExternalValue': ''
+      '@IsHidden': 0
+      labels:
+        label:
+          '@description': 10%割引
+          '@languagecode': 1041
+      Descriptions:
+        Description:
+          '@description': ''
+          '@languagecode': 1041
+    - '@value': 3
+      '@ExternalValue': ''
+      '@IsHidden': 0
+      labels:
+        label:
+          '@description': 最低販売価格
+          '@languagecode': 1041
+      Descriptions:
+        Description:
+          '@description': ''
+          '@languagecode': 1041
+    - '@value': 126750001
+      '@ExternalValue': ''
+      '@IsHidden': 0
+      labels:
+        label:
+          '@description': 価格パターン適用外
+          '@languagecode': 1041
+      Descriptions:
+        Description:
+          '@description': ''
+          '@languagecode': 1041

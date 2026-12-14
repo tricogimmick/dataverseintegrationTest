@@ -1,0 +1,41 @@
+RootComponents:
+  RootComponent:
+  - '@type': 1
+    '@schemaName': tg_1
+    '@behavior': 0
+  - '@type': 1
+    '@schemaName': tg_estimate
+    '@behavior': 0
+  - '@type': 1
+    '@schemaName': tg_estimate_detail
+    '@behavior': 0
+  - '@type': 1
+    '@schemaName': tg_sales
+    '@behavior': 0
+  - '@type': 9
+    '@schemaName': tg_estimaye_data_type
+    '@behavior': 0
+  - '@type': 9
+    '@schemaName': tg_price_pattern_type
+    '@behavior': 0
+  - '@type': 9
+    '@schemaName': tg_salestype
+    '@behavior': 0
+  - '@type': 61
+    '@schemaName': tg_common.js
+    '@behavior': 0
+  - '@type': 61
+    '@schemaName': tg_sample
+    '@behavior': 0
+  - '@type': 61
+    '@schemaName': tg_test.js
+    '@behavior': 0
+  - '@type': 61
+    '@schemaName': tg_test1
+    '@behavior': 0
+  - '@type': 62
+    '@schemaName': tg_Sales
+    '@behavior': 0
+  - '@type': 80
+    '@schemaName': tg_Sales
+    '@behavior': 0
