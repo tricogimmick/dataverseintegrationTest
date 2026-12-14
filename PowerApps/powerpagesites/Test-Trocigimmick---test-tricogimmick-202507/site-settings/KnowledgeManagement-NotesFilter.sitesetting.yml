@@ -1,0 +1,5 @@
+description: 'ここに入力した接頭辞は、メモのテキストをフィルター処理するときに使用されます。フィルター処理すると、ポータルに公開されるメモをコントロールできます。例: *WEB*'
+id: a9686606-46c2-4a13-8d05-ef0654ac2b58
+name: KnowledgeManagement/NotesFilter
+value: '*WEB*'
+websiteid: 81f6d38c-9992-4f55-ba41-a1726493d139

@@ -1,0 +1,22 @@
+accountrelationship: 
+adx_entitypermission_webrole:
+- 6ba999fe-c603-440b-a377-37ec043120dc
+- fe94a3f5-b1f0-492b-82c2-7ae5ab87bf35
+- 3202a16a-f1ac-425a-8693-aea5ee47e748
+append: false
+appendto: false
+childTablePermissions: []
+contactrelationship: 
+create: false
+delete: false
+entitylogicalname: cr7b2_test1
+entityname: 検証用テーブル
+filecontent: 
+id: e86b1fb2-cb02-4cf6-be5d-11453c885174
+name: 検証用テーブル
+parententitypermission: 
+parentrelationship: 
+read: true
+scope: 756150000
+websiteid: 81f6d38c-9992-4f55-ba41-a1726493d139
+write: false

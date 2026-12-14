@@ -1,0 +1,5 @@
+description: 外部 ID プロバイダーとして Azure AD を有効または無効にします。既定では、true に設定されています。
+id: 2037d7e6-f115-4516-a28c-d55ff207d5e8
+name: Authentication/Registration/AzureADLoginEnabled
+value: true
+websiteid: 81f6d38c-9992-4f55-ba41-a1726493d139

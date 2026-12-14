@@ -1,0 +1,5 @@
+description: このポータルでファセット検索を使用するかどうかを決定します。
+id: eb511015-fcf3-4fdd-927e-4997d40ec4fc
+name: Search/FacetedView
+value: True
+websiteid: 81f6d38c-9992-4f55-ba41-a1726493d139

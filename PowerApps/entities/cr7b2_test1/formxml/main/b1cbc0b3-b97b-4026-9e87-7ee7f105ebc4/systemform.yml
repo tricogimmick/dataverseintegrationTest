@@ -1,0 +1,149 @@
+systemform:
+  formid: '{b1cbc0b3-b97b-4026-9e87-7ee7f105ebc4}'
+  IntroducedVersion: 1.0
+  FormPresentation: 1
+  FormActivationState: 1
+  form:
+    '@headerdensity': HighWithControls
+    tabs:
+      tab:
+        '@verticallayout': true
+        '@id': '{6d262c11-230c-484d-b955-54f0d293ccb5}'
+        '@IsUserDefined': 1
+        '@name': Tab1
+        labels:
+          label:
+            '@description': 全般
+            '@languagecode': 1041
+        columns:
+          column:
+            '@width': 100%
+            sections:
+              section:
+                '@showlabel': false
+                '@showbar': false
+                '@IsUserDefined': 0
+                '@id': '{0bc62fc4-598a-4997-b544-e5c1150bbd7a}'
+                '@name': Section1
+                labels:
+                  label:
+                    '@description': 全般
+                    '@languagecode': 1041
+                rows:
+                  row:
+                  - cell:
+                      '@id': '{b56ec63b-8285-4931-aa74-b3fec97f49eb}'
+                      labels:
+                        label:
+                          '@description': Name
+                          '@languagecode': 1041
+                      control:
+                        '@id': cr7b2_name
+                        '@classid': '{4273EDBD-AC1D-40d3-9FB2-095C621B552D}'
+                        '@datafieldname': cr7b2_name
+                  - cell:
+                      '@id': '{c17fac95-6222-4756-9579-d295d24872ea}'
+                      '@locklevel': 0
+                      '@colspan': 1
+                      '@rowspan': 1
+                      labels:
+                        label:
+                          '@description': 記事
+                          '@languagecode': 1041
+                      control:
+                        '@id': cr7b2_content
+                        '@classid': '{4273EDBD-AC1D-40D3-9FB2-095C621B552D}'
+                        '@datafieldname': cr7b2_content
+                        '@disabled': false
+                  - cell:
+                      '@id': '{6b74618d-fdfb-4f40-89ee-30583f8e2164}'
+                      '@locklevel': 0
+                      '@colspan': 1
+                      '@rowspan': 1
+                      labels:
+                        label:
+                          '@description': 添付ファイル
+                          '@languagecode': 1041
+                      control:
+                        '@id': cr7b2_attachment_file
+                        '@classid': '{0A7FF475-B016-4687-9CE5-042BFDBD6519}'
+                        '@datafieldname': cr7b2_attachment_file
+                        '@disabled': false
+                  - cell:
+                      '@id': '{b8fe0000-c51c-4706-b436-f32b581f6db6}'
+                      labels:
+                        label:
+                          '@description': 所有者
+                          '@languagecode': 1041
+                      control:
+                        '@id': ownerid
+                        '@classid': '{270BD3DB-D9AF-4782-9025-509E298DEC0A}'
+                        '@datafieldname': ownerid
+    header:
+      '@id': '{20c3b122-31a1-4d25-b5d5-9d35f01a88dc}'
+      '@celllabelposition': Top
+      '@columns': 111
+      '@labelwidth': 115
+      '@celllabelalignment': Left
+      rows:
+        row:
+          cell:
+          - '@id': '{0fed7697-c8ca-4e1b-af9d-b8044a1d0662}'
+            '@showlabel': false
+            labels:
+              label:
+                '@description': ''
+                '@languagecode': 1041
+          - '@id': '{8a57f453-d3fc-476c-9e9e-8fbb8b4269c2}'
+            '@showlabel': false
+            labels:
+              label:
+                '@description': ''
+                '@languagecode': 1041
+          - '@id': '{b742f53e-b2fd-41e5-853e-1f90387b5e2e}'
+            '@showlabel': false
+            labels:
+              label:
+                '@description': ''
+                '@languagecode': 1041
+    footer:
+      '@id': '{ff5888ed-86a9-4f42-ada3-005108aff77b}'
+      '@celllabelposition': Top
+      '@columns': 111
+      '@labelwidth': 115
+      '@celllabelalignment': Left
+      rows:
+        row:
+          cell:
+          - '@id': '{ed5a0af2-2f50-490a-9b9f-9b9c39ff9008}'
+            '@showlabel': false
+            labels:
+              label:
+                '@description': ''
+                '@languagecode': 1041
+          - '@id': '{76b21261-e24b-4ff1-84df-749d3f4c590a}'
+            '@showlabel': false
+            labels:
+              label:
+                '@description': ''
+                '@languagecode': 1041
+          - '@id': '{66d091b2-a5f8-44e4-93e0-d96b8463fd84}'
+            '@showlabel': false
+            labels:
+              label:
+                '@description': ''
+                '@languagecode': 1041
+    DisplayConditions:
+      '@Order': 0
+      '@FallbackForm': true
+      Everyone: 
+  IsCustomizable: 1
+  CanBeDeleted: 1
+  LocalizedNames:
+    LocalizedName:
+      '@description': Main
+      '@languagecode': 1041
+  Descriptions:
+    Description:
+      '@description': このエンティティ用のフォームです。
+      '@languagecode': 1041

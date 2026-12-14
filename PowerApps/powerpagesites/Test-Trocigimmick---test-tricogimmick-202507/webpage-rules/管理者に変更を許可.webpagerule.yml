@@ -1,0 +1,7 @@
+adx_webpageaccesscontrolrule_webrole:
+- 6ba999fe-c603-440b-a377-37ec043120dc
+id: 467c7bbb-c6e7-47fd-a8ee-cde60e375f88
+name: 管理者に変更を許可
+right: 1
+webpageid: bd1e0ff9-66b1-49a4-b41a-8607648c1ddd
+websiteid: 81f6d38c-9992-4f55-ba41-a1726493d139

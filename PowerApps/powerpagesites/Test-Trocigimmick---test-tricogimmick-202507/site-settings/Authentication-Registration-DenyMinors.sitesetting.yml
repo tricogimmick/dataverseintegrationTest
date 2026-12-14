@@ -1,0 +1,5 @@
+description: 未成年のポータルの使用を拒否します。既定では、false に設定されます。
+id: 0cc85233-96a4-439c-beb1-aae84923dcbf
+name: Authentication/Registration/DenyMinors
+value: false
+websiteid: 81f6d38c-9992-4f55-ba41-a1726493d139

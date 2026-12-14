@@ -1,0 +1,5 @@
+description: この設定を有効にすると、ポータル タイムラインにすべての顧客活動が表示されます。
+id: ccaa7141-e6b3-4a0c-be0f-1d165c4335ff
+name: CustomerSupport/DisplayAllUserActivitiesOnTimeline
+value: false
+websiteid: 81f6d38c-9992-4f55-ba41-a1726493d139

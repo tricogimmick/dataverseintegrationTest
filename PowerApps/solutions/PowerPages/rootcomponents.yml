@@ -1,0 +1,5 @@
+RootComponents:
+  RootComponent:
+    '@type': 1
+    '@schemaName': cr7b2_test1
+    '@behavior': 0

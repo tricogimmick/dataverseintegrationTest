@@ -1,0 +1,5 @@
+description: 新しく追加されたサポート対象言語で複製される Web ページ階層の深さを制御するサイト設定です。Web ページが複製されるとき、新しく追加された言語で Web リンク セットとコンテンツ スニペットが複製されます。
+id: f9aa0d56-3328-4dc5-b62c-d3bfd9471e8e
+name: MultiLanguage/MaximumDepthToClone
+value: 3
+websiteid: 81f6d38c-9992-4f55-ba41-a1726493d139

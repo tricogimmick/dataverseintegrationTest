@@ -1,0 +1,5 @@
+description: true または false の値です。true に設定すると、ローカル アカウントが廃止とマークされます。ポータル ユーザーは、廃止されていないアカウントに移行する必要があります。
+id: e1838438-7ec2-4a9a-b81f-01be2811a40d
+name: Authentication/Registration/LocalLoginDeprecated
+value: False
+websiteid: 81f6d38c-9992-4f55-ba41-a1726493d139

@@ -1,0 +1,26 @@
+attachfile: false
+attachfilelabel: ''
+attachfilemaxsize: 
+attachfilestoragelocation: 756150000
+captcharequired: false
+containername: ''
+entityFormMetadatas:
+- 9f15cb4b-35c2-4704-80bb-8439e4606b84
+entityname: cr7b2_test1
+entitypermissionsenabled: true
+entitysourcetype: 756150001
+formname: Main
+hideformonsuccess: true
+id: 01ed210e-cb93-4316-887e-8454b49791dc
+lcid: 1041
+maximumnooffiles: 5
+mode: 100000002
+name: Main
+onsuccess: 756150000
+recordidquerystringparametername: id
+redirecturl: 
+redirectwebpage: 
+showcaptchaforauthenticatedusers: false
+storageaccountname: ''
+successmessage: ''
+websiteid: 81f6d38c-9992-4f55-ba41-a1726493d139

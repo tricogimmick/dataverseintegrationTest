@@ -1,0 +1,26 @@
+MissingDependencies:
+  MissingDependency:
+  - Required:
+      '@type': 1
+      '@schemaName': mspp_webrole
+      '@displayName': Web ロール
+      '@solution': PowerPages_Apps (1.0.2610.0)
+      package:
+        '@appName': Power Pages Core Package
+        '@version': 1.1.2610.280
+        '#text': PowerPages_Core (1.1.2610.280)
+    Dependent:
+      '@type': powerpagecomponent
+      '@id': '{d0697972-a349-49f2-8e24-f90f5fb684b6}'
+  - Required:
+      '@type': 1
+      '@schemaName': powerpagecomponent
+      '@displayName': サイト コンポーネント
+      '@solution': PowerPages_CoreBase (1.1.2610.6)
+      package:
+        '@appName': Power Pages Core Package
+        '@version': 1.1.2610.280
+        '#text': PowerPages_Core (1.1.2610.280)
+    Dependent:
+      '@type': powerpagecomponent
+      '@id': '{a5a39941-2cac-f111-aaab-002248ff4472}'

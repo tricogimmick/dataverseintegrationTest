@@ -1,0 +1,5 @@
+description: 'Authentication/LoginThrottling/MaxInvaildAttemptsFromIPAddress の時間が範囲内に収まってから、IP アドレスが Authentication/LoginThrottling/IpAddressTimeoutTimeSpan を待機する必要があります。既定値: 00:03:00 (3 分)'
+id: a4504c69-7a16-4e95-bc9b-d4bde9cef00c
+name: Authentication/LoginThrottling/MaxAttemptsTimeLimitTimeSpan
+value: 00:03:00
+websiteid: 81f6d38c-9992-4f55-ba41-a1726493d139

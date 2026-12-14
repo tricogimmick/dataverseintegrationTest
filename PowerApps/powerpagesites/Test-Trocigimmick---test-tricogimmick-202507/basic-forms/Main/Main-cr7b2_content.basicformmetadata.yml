@@ -1,0 +1,29 @@
+adddescription: false
+addPrePopulate: false
+attributelogicalname: cr7b2_content
+controlstyle: 
+description: '[{"LCID":1041,"Value":""}]'
+descriptionposition: 100000000
+entityform: 01ed210e-cb93-4316-887e-8454b49791dc
+fieldisrequired: false
+fieldType: StringType
+id: 9f15cb4b-35c2-4704-80bb-8439e4606b84
+isPCFComponent: false
+label: '[{"LCID":1041,"Value":"記事"}]'
+lcid: 1041
+name: Main cr7b2_content
+requiredfieldvalidationerrormessage: '[{"LCID":1041,"Value":""}]'
+telemetryData:
+  fieldType: StringType
+  formId: 01ed210e-cb93-4316-887e-8454b49791dc
+  isPrePopulateEnabled: false
+type: 100000000
+useattributedescriptionproperty: false
+useCustomErrorMessage: false
+validationMode: simple
+validationregularexpression: ''
+validationregularexpressionerrormessage: '[{"LCID":1041,"Value":""}]'
+validationSimple:
+  maxCharCount: ''
+  isRequired: false
+websiteid: 81f6d38c-9992-4f55-ba41-a1726493d139

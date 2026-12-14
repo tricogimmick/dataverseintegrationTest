@@ -1,0 +1,5 @@
+description: フッター Web テンプレートを出力キャッシュするかどうかを設定します。
+id: 92ae6b5e-43a0-4846-9d5f-f7093b7dc2f7
+name: Footer/OutputCache/Enabled
+value: True
+websiteid: 81f6d38c-9992-4f55-ba41-a1726493d139

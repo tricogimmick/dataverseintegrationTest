@@ -1,0 +1,5 @@
+description: レコードの種類のファセット ビューで、エントリの下のエンティティをグループ化するために使用されます。
+id: 741b439d-dbda-4a07-9e0a-ea84f3f7dfdb
+name: Search/RecordTypeFacetsEntities
+value: Downloads:annotation,adx_webfile
+websiteid: 81f6d38c-9992-4f55-ba41-a1726493d139

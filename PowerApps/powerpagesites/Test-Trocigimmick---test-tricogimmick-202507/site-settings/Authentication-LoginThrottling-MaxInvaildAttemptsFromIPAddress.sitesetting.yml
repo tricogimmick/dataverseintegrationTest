@@ -1,0 +1,5 @@
+description: '非認証ログインの試行が Authentication/LoginThrottling/MaxAttemptsTimeLimitTimeSpan 時間内に発生した場合に、Authentication/LoginThrottling/IpAddressTimeoutTimeSpan に対して IP アドレスをブロックする前に、IP アドレスから非認証ログインが試行される既定の回数。既定値: 1000'
+id: e052a39b-574f-4b21-bca4-349f9cb3699b
+name: Authentication/LoginThrottling/MaxInvaildAttemptsFromIPAddress
+value: 1000
+websiteid: 81f6d38c-9992-4f55-ba41-a1726493d139

@@ -1,0 +1,5 @@
+description: ヘッダー Web テンプレートを出力キャッシュするかどうかを設定します。
+id: 92e73452-593a-4ad2-8327-329d656932ce
+name: Header/OutputCache/Enabled
+value: True
+websiteid: 81f6d38c-9992-4f55-ba41-a1726493d139

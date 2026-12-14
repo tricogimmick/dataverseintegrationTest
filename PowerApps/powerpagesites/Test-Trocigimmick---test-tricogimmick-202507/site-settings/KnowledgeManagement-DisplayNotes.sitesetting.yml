@@ -1,0 +1,5 @@
+description: サポート情報記事に添付ファイルを表示するかどうかを制御する設定
+id: a48035a6-fd23-4660-a2dd-dc12df342dea
+name: KnowledgeManagement/DisplayNotes
+value: false
+websiteid: 81f6d38c-9992-4f55-ba41-a1726493d139

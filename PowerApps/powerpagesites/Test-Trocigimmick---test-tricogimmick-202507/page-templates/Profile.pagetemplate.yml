@@ -1,0 +1,7 @@
+entityname: adx_webpage
+id: dca35899-e65a-4e8e-acd3-54bb44f9a96e
+isdefault: false
+name: Profile
+rewriteurl: ~/Pages/Profile.aspx
+usewebsiteheaderandfooter: true
+websiteid: 81f6d38c-9992-4f55-ba41-a1726493d139

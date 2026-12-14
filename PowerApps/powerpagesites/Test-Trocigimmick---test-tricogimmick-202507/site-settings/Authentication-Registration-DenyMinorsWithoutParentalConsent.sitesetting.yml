@@ -1,0 +1,5 @@
+description: 保護者の承諾のない未成年のポータルの使用を拒否します。既定では、false に設定されます。
+id: 988dd9c0-2380-4cb4-8632-521ab353838f
+name: Authentication/Registration/DenyMinorsWithoutParentalConsent
+value: false
+websiteid: 81f6d38c-9992-4f55-ba41-a1726493d139

@@ -1,0 +1,5 @@
+description: true または false の値です。true に設定すると、ポータル ユーザーの連絡先に関する [最後のログイン成功] フィールドは、ユーザーが正常にサインインしたときの日付と時刻に更新されます。
+id: c9f81732-5bcf-4885-8a34-37532f21c09b
+name: Authentication/LoginTrackingEnabled
+value: False
+websiteid: 81f6d38c-9992-4f55-ba41-a1726493d139

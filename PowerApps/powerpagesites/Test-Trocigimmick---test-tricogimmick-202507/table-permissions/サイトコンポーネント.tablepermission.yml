@@ -1,0 +1,16 @@
+adx_entitypermission_webrole:
+- 3202a16a-f1ac-425a-8693-aea5ee47e748
+- 6ba999fe-c603-440b-a377-37ec043120dc
+- fe94a3f5-b1f0-492b-82c2-7ae5ab87bf35
+append: true
+appendto: true
+create: true
+delete: true
+entitylogicalname: powerpagecomponent
+entityname: サイトコンポーネント
+id: a5a39941-2cac-f111-aaab-002248ff4472
+name: サイトコンポーネント
+read: true
+scope: 756150000
+websiteid: 81f6d38c-9992-4f55-ba41-a1726493d139
+write: true

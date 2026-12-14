@@ -1,0 +1,5 @@
+description: true または false の値です。true に設定すると、ポータルにサイトの使用条件が表示されます。ユーザーは使用条件に同意する必要があり、同意するとユーザーが認証済みと見なされ、サイトを使用できるようになります。
+id: c7438b77-8e94-49e4-8859-2763d4b630d6
+name: Authentication/Registration/TermsAgreementEnabled
+value: false
+websiteid: 81f6d38c-9992-4f55-ba41-a1726493d139

@@ -1,0 +1,8 @@
+description: >-
+  検索論理名フィルター オプションのコレクションです。ここで値を定義すると、サイト全体の検索にドロップダウン フィルター オプションが追加されます。
+
+
+  この値は、名前/値のペア形式で指定する必要があります。名前と値をコロンで区切り、ペアをセミコロンで区切ります。例:「Forums:adx_communityforum,adx_communityforumthread,adx_communityforumpost;Blogs:adx_blog,adx_blogpost,adx_blogpostcomment」。
+id: a96039cb-1fd8-423c-880b-955b2dd248ee
+name: search/filters
+websiteid: 81f6d38c-9992-4f55-ba41-a1726493d139

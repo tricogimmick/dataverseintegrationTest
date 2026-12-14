@@ -1,0 +1,47 @@
+savedquery:
+  IsCustomizable: 1
+  CanBeDeleted: 0
+  isquickfindquery: 0
+  isprivate: 0
+  isdefault: 1
+  savedqueryid: '{2b96080f-c8ee-48cc-8fbe-fc5c2fa8781b}'
+  layoutxml:
+    grid:
+      '@name': cr7b2_test1s
+      '@jump': cr7b2_name
+      '@select': 1
+      '@icon': 1
+      '@preview': 1
+      row:
+        '@name': cr7b2_test1
+        '@id': cr7b2_test1id
+        cell:
+        - '@name': cr7b2_name
+          '@width': 300
+        - '@name': createdon
+          '@width': 125
+  querytype: 2
+  fetchxml:
+    fetch:
+      '@version': 1.0
+      '@mapping': logical
+      entity:
+        '@name': cr7b2_test1
+        attribute:
+        - '@name': cr7b2_test1id
+        - '@name': cr7b2_name
+        - '@name': createdon
+        order:
+          '@attribute': cr7b2_name
+          '@descending': false
+        filter:
+          '@type': and
+          condition:
+            '@attribute': statecode
+            '@operator': eq
+            '@value': 0
+  IntroducedVersion: 1.0
+  LocalizedNames:
+    LocalizedName:
+      '@description': 検証用テーブル関連ビュー
+      '@languagecode': 1041

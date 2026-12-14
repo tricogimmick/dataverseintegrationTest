@@ -1,0 +1,5 @@
+description: ポータルでサインイン成功後にユーザーをプロファイル ページにリダイレクトできるかどうかを設定します。既定では、true に設定されています。
+id: 04e012fc-ebb5-481d-8da2-d4e61ad411a7
+name: Authentication/Registration/ProfileRedirectEnabled
+value: true
+websiteid: 81f6d38c-9992-4f55-ba41-a1726493d139

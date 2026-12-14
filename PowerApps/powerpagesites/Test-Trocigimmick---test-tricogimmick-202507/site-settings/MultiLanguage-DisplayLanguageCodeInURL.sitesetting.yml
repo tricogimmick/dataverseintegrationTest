@@ -1,0 +1,5 @@
+description: 言語コードがポータル URL に含まれるかどうかを決定するサイト設定です。
+id: 5a71826c-7099-43f5-b541-34658ec27edb
+name: MultiLanguage/DisplayLanguageCodeInURL
+value: False
+websiteid: 81f6d38c-9992-4f55-ba41-a1726493d139
